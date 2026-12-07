@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brave_dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="brave_light.png">
-    <img alt="Brave Logo" src="brave_light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="metadata/brave_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="metadata/brave_light.png">
+    <img alt="Brave Logo" src="metadata/brave_light.png">
   </picture>
 </p>
 
