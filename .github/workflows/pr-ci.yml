@@ -471,7 +471,7 @@ jobs:
         uses: ./.github/actions/publish-badge
         with:
           deploy-key: ${{ secrets.OVERLAY_SYNC_DEPLOY_KEY }}
-          repo: git@github.com:${{ github.repository_owner }}/another-brave-overlay-testing.git
+          repo: git@github.com:${{ github.repository_owner }}/another-brave-overlay.git
           branch: badges
           filename: ${{ steps.badge.outputs.filename }}
           source: badge.json
@@ -547,7 +547,7 @@ jobs:
         uses: ./.github/actions/publish-badge
         with:
           deploy-key: ${{ secrets.OVERLAY_SYNC_DEPLOY_KEY }}
-          repo: git@github.com:${{ github.repository_owner }}/another-brave-overlay-testing.git
+          repo: git@github.com:${{ github.repository_owner }}/another-brave-overlay.git
           branch: badges
           filename: ${{ steps.badge.outputs.filename }}
           source: badge.json
