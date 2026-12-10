@@ -161,6 +161,85 @@
       },
       "verify_sig_skip_reason": "stream does not use signature verification",
       "verify_sig_testable": false
+    },
+    "1.102.66": {
+      "distfiles": {
+        "brave-browser-beta_1.102.66_amd64.deb": {
+          "blake2b": "c084493788c5a2dd79fb8072c3d59e6158dc633de3baac3b06fc13ad5cf6b7343cc7918fbca38cdadb630496ce6b854cd0484a9ef1a601609da108868d38d247",
+          "filename": "brave-browser-beta_1.102.66_amd64.deb",
+          "sha256": "70df346365278a9ac2595897612b12b0ed035ff86b0b20d6c0f8ab42eeb5134a",
+          "sha512": "240901822689014bbaa8c2d0d8819e437c4712698bfc395eff9794470a54b8121d582a6f82e6993888bfd21e9f12f777d9fcb8ce4ab2d342f534b8c6e02c5fab",
+          "size": 161628968,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_amd64.deb"
+        },
+        "brave-browser-beta_1.102.66_amd64.deb.sha256": {
+          "blake2b": "d2b360cc4b801768390998286c9fef05a211d31ae45656deb9fbaa8102f53dff1c6227c1d637aca023174397d5316ebe5291c1a96e41ce738421c8c40a19beca",
+          "filename": "brave-browser-beta_1.102.66_amd64.deb.sha256",
+          "sha256": "6406b1f7424e23343810fbfc9e2cab1721a921f917d3157462acca247fcadae3",
+          "sha512": "527f50703e58c1668d0c703f4e54cf72f0a5ef41acd8d3676da31ce5339c47ee8cf7248917b8f9af152d7f444df4f07c11c1e66358106a6efea6bbb63c17d7c3",
+          "size": 103,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_amd64.deb.sha256"
+        },
+        "brave-browser-beta_1.102.66_amd64.deb.sha256.asc": {
+          "blake2b": "78c5613fd55fa858c8e07d8bf2368cce86ecbcbd2ab50424b1f390954b73858864bb66e59186b84b3ec376186a8174623dcd7526aaba8a87b300bcc8e4afdb8e",
+          "filename": "brave-browser-beta_1.102.66_amd64.deb.sha256.asc",
+          "sha256": "252edbbe12a9260c77009656a6b30815444731404844c12ed6f095d7b7d0c73b",
+          "sha512": "d528b58609e9b514bcc8aaf221f5a20beffc0786f9dc2badc2671d6793fd162d94b66879562ec0fc431af56542b351b2c1bb5d4bb24d194a03b6c623a5c604eb",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_amd64.deb.sha256.asc"
+        },
+        "brave-browser-beta_1.102.66_arm64.deb": {
+          "blake2b": "c4acb7bbdbe048fbcf3b224ec6f93e2223ee3ec76a3a056730c31e0b61c0e0a95a8c9ec1a433ad892b6b6429a8eaa53e6e59ce4ec25bf953467cabd934a79226",
+          "filename": "brave-browser-beta_1.102.66_arm64.deb",
+          "sha256": "9fc6507c5c3f1b9ba511de98c338ec71dce39fc695aabfcd30d80417a9106bb5",
+          "sha512": "b545466a2093085f9982be8945cb4a2d003df59884b76009b848688cb8655b9bea3263a034fea08f08373fb442a55a2d9abd4bfe02643e56d29f77444f4490fc",
+          "size": 149908456,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_arm64.deb"
+        },
+        "brave-browser-beta_1.102.66_arm64.deb.sha256": {
+          "blake2b": "9c362dff0a45351c7557782d6770f2cab277bc8929a9a95d10024159ee1eec0ffd3fcdcaef8d08be6ca6fbe547c5f72bcdc82215ddd4106e8efb58bdc9806c68",
+          "filename": "brave-browser-beta_1.102.66_arm64.deb.sha256",
+          "sha256": "606579cde617e1e195fd43455acf5770b58233ed4b854b52377834616e2949cb",
+          "sha512": "51a4d0a86ecc2b27f9db3345a9e2947873508063758263b1bcdcdf7e6729305f20ae404d0708b21947bf668700bd6bf87f53e7de73cec858360043dc879ccb27",
+          "size": 103,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_arm64.deb.sha256"
+        },
+        "brave-browser-beta_1.102.66_arm64.deb.sha256.asc": {
+          "blake2b": "f7b71a2a452a8dd4f52ccfe655bd7425fc41541ac04a257394ec54387ed95cd8d2d13a8f7ab6ddab42a2551447925030022967bf41f4046551c48de5e24e3868",
+          "filename": "brave-browser-beta_1.102.66_arm64.deb.sha256.asc",
+          "sha256": "e9273a66749c137f654955e68bcc1aca89c35ef4c924e3fdb91b4963063db1dc",
+          "sha512": "7ed207c13314e1136aa2988e580ef41971d3fe6315089d775ac7b270fdcc702b4b22e8a3d608c017de39d42dc55f66c437f75c0c208ae139488e5785238408fa",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.66/brave-browser-beta_1.102.66_arm64.deb.sha256.asc"
+        }
+      },
+      "ebuild_rel_path": "www-client/brave-browser-beta/brave-browser-beta-1.102.66.ebuild",
+      "final": true,
+      "is_official_signature": true,
+      "payload_sha256": {
+        "brave-browser-beta_1.102.66_amd64.deb": "70df346365278a9ac2595897612b12b0ed035ff86b0b20d6c0f8ab42eeb5134a",
+        "brave-browser-beta_1.102.66_arm64.deb": "9fc6507c5c3f1b9ba511de98c338ec71dce39fc695aabfcd30d80417a9106bb5"
+      },
+      "pv": "1.102.66",
+      "pvr": "1.102.66",
+      "revision": 0,
+      "signature_key": null,
+      "signature_markers": {
+        "brave-browser-beta_1.102.66_amd64.deb.sha256": "sha256=6406b1f7424e23343810fbfc9e2cab1721a921f917d3157462acca247fcadae3;updated_at=2026-12-10T14:11:59Z",
+        "brave-browser-beta_1.102.66_amd64.deb.sha256.asc": "sha256=252edbbe12a9260c77009656a6b30815444731404844c12ed6f095d7b7d0c73b;updated_at=2026-12-10T14:12:03Z",
+        "brave-browser-beta_1.102.66_arm64.deb.sha256": "sha256=606579cde617e1e195fd43455acf5770b58233ed4b854b52377834616e2949cb;updated_at=2026-12-10T14:13:27Z",
+        "brave-browser-beta_1.102.66_arm64.deb.sha256.asc": "sha256=e9273a66749c137f654955e68bcc1aca89c35ef4c924e3fdb91b4963063db1dc;updated_at=2026-12-10T14:13:32Z"
+      },
+      "template_vars": {
+        "channel": "beta",
+        "deb_amd64": "brave-browser-beta_1.102.66_amd64.deb",
+        "deb_arm64": "brave-browser-beta_1.102.66_arm64.deb",
+        "pn": "brave-browser-beta",
+        "product": "brave-browser",
+        "release_tag": "v1.102.66"
+      },
+      "verify_sig_skip_reason": "stream does not use signature verification",
+      "verify_sig_testable": false
     }
   }
 }
