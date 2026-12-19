@@ -4,164 +4,6 @@
   "schema_version": 1,
   "stream_id": "brave-origin-nightly",
   "versions": {
-    "1.102.58": {
-      "distfiles": {
-        "brave-origin-nightly_1.102.58_amd64.deb": {
-          "blake2b": "9adf99b3d7183e9f864414044ca7f2816f419e47c63986cbd7c59b326a455e4328a8f925ffcc2fc7c6841934d1ed7524f1360959c8cfdee051819115b5ed2021",
-          "filename": "brave-origin-nightly_1.102.58_amd64.deb",
-          "sha256": "02f88bf7a98ec5f3d51d5f57344b256bbda9e4a0d4730dd65be27400b34e7f8b",
-          "sha512": "fa9f320ebdf8944689a2a9b3b89dbb8ac00e98945cd7903a25fd8f8d80eaec138f4806ab9edec66e03e401c62639ae25913a38ab0ac9bf337ce0bb429e85adde",
-          "size": 143532636,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_amd64.deb"
-        },
-        "brave-origin-nightly_1.102.58_amd64.deb.sha256": {
-          "blake2b": "45c0cadab7a40c11050e80469f09a9b2482d7bd52224922e164322c4fd5f8b6fb5bbbfb7b93731ec5072e969c0f812fec8533738867dafd936a5ec450cd4e9a1",
-          "filename": "brave-origin-nightly_1.102.58_amd64.deb.sha256",
-          "sha256": "f303176b17ca27897f785f452f4036ee1ce66c355d08eeebbc9cabec52230efc",
-          "sha512": "200772d43e7987e68863047478140abd489e5dfd5b185b92ff1fecbb0fa36f9898eb8491288a20d498f3cb2f1b981e644addbeee108319a048e9030b5f5928e8",
-          "size": 105,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_amd64.deb.sha256"
-        },
-        "brave-origin-nightly_1.102.58_amd64.deb.sha256.asc": {
-          "blake2b": "1caab18d0dbce3857afc3ff4f4e12f27cbd2b0fb33112009eebfa5e8cefcf98846717b732443c1f22568dc552e9a8caa26c6ea33fba9178187f75bf5801dc1cc",
-          "filename": "brave-origin-nightly_1.102.58_amd64.deb.sha256.asc",
-          "sha256": "d09d025f72366314e097fd3397921f5a4d58d406b0c2bd24fc72b5285a3f8709",
-          "sha512": "45a429b934f9fe65ce9fb54615bd8cca4f9727bf646c587c45cead42151958bed57a1c763b4226e7e39e82b0cb8b8f5e5b3cd80e18456292af86822f5fe7dd86",
-          "size": 833,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_amd64.deb.sha256.asc"
-        },
-        "brave-origin-nightly_1.102.58_arm64.deb": {
-          "blake2b": "e417b44662da2f8e42274e481d48613f36d3343fc10cd5dec7f1f2503b44b13eff3ab0b494379af9d1d9b4d08204866912e1d20fa1856b274fb0a19dc365a5b5",
-          "filename": "brave-origin-nightly_1.102.58_arm64.deb",
-          "sha256": "63ea783a74649f3e41f73792408c1a7a4d8350ab6b272d2a34e9573fabf175bc",
-          "sha512": "eb002bedc0c59853aae31497a74e4ee606a0aa5851e2974c1255c229f495adb158e06aac2739508ff77e47260b3a67a5c5d6a76c179f2b36f153491b8ed275ca",
-          "size": 133477604,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_arm64.deb"
-        },
-        "brave-origin-nightly_1.102.58_arm64.deb.sha256": {
-          "blake2b": "300efafd091c18580ef10d794650c7196936c1fcefc3fab7335786bcdce308136f40e519f2c7c065b2e5f8aeac7c44d4c55bb17cd186004e3f4eb26fa4d7fbf5",
-          "filename": "brave-origin-nightly_1.102.58_arm64.deb.sha256",
-          "sha256": "02ffbbda839fe12e8d26698e3f098bc8eaffebe68477bcd7b252114a4041d5f7",
-          "sha512": "ac99ee8dc0d103c8682dfd45dc603067fa3b17016f910ae70af9e74f01a278b4b59a9f8e0ab174fb37725ec7d5ed1e6d9d62794d7aa0fb232b6c6ac25464f7a0",
-          "size": 105,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_arm64.deb.sha256"
-        },
-        "brave-origin-nightly_1.102.58_arm64.deb.sha256.asc": {
-          "blake2b": "a17097744c9db37eb897866fb516b8ca9bb000662075b6b66fe3b2a9cb9b1e3683892f06742ee359d194671483e74010ff93b30bb60fe3ca180caf1f83c7ddbb",
-          "filename": "brave-origin-nightly_1.102.58_arm64.deb.sha256.asc",
-          "sha256": "0ac4d501c065c4d913597afcac3620f31839ce3e64ebcadf8b0477ddd1c33aab",
-          "sha512": "603b57c8d6bb0e64760d0e1e19b348bc22e5df8d454fe6374b55ca83bb1d820457008939428f0c11e969faed2dd2b6062c83a14db57e2d3f395d762a03720303",
-          "size": 833,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-origin-nightly_1.102.58_arm64.deb.sha256.asc"
-        }
-      },
-      "ebuild_rel_path": "www-client/brave-origin-nightly/brave-origin-nightly-1.102.58.ebuild",
-      "final": true,
-      "is_official_signature": true,
-      "payload_sha256": {
-        "brave-origin-nightly_1.102.58_amd64.deb": "02f88bf7a98ec5f3d51d5f57344b256bbda9e4a0d4730dd65be27400b34e7f8b",
-        "brave-origin-nightly_1.102.58_arm64.deb": "63ea783a74649f3e41f73792408c1a7a4d8350ab6b272d2a34e9573fabf175bc"
-      },
-      "pv": "1.102.58",
-      "pvr": "1.102.58",
-      "revision": 0,
-      "signature_key": null,
-      "signature_markers": {
-        "brave-origin-nightly_1.102.58_amd64.deb.sha256": "sha256=f303176b17ca27897f785f452f4036ee1ce66c355d08eeebbc9cabec52230efc;updated_at=2026-12-02T13:47:02Z",
-        "brave-origin-nightly_1.102.58_amd64.deb.sha256.asc": "sha256=d09d025f72366314e097fd3397921f5a4d58d406b0c2bd24fc72b5285a3f8709;updated_at=2026-12-02T13:47:05Z",
-        "brave-origin-nightly_1.102.58_arm64.deb.sha256": "sha256=02ffbbda839fe12e8d26698e3f098bc8eaffebe68477bcd7b252114a4041d5f7;updated_at=2026-12-02T13:23:59Z",
-        "brave-origin-nightly_1.102.58_arm64.deb.sha256.asc": "sha256=0ac4d501c065c4d913597afcac3620f31839ce3e64ebcadf8b0477ddd1c33aab;updated_at=2026-12-02T13:24:03Z"
-      },
-      "template_vars": {
-        "channel": "nightly",
-        "deb_amd64": "brave-origin-nightly_1.102.58_amd64.deb",
-        "deb_arm64": "brave-origin-nightly_1.102.58_arm64.deb",
-        "pn": "brave-origin-nightly",
-        "product": "brave-origin",
-        "release_tag": "v1.102.58"
-      },
-      "verify_sig_skip_reason": "stream does not use signature verification",
-      "verify_sig_testable": false
-    },
-    "1.103.45": {
-      "distfiles": {
-        "brave-origin-nightly_1.103.45_amd64.deb": {
-          "blake2b": "070b8f355ede58ea5d3f7780e3198a774e5b44c0cac8d1cf9badc89857715f24f66c2695e6db7ea78ab6641421c67715533af04bcd495ef188e7e7e7f2e3bc84",
-          "filename": "brave-origin-nightly_1.103.45_amd64.deb",
-          "sha256": "0c842d856a6a9b9070fede423afa1fca65d3acb91602bbf579d55519511a5c93",
-          "sha512": "c1ce7a769ff04cfff07061a925ac3c7cf216f0454baf83a9b3d74ad42dc2dc7352e9017b5f8d1a3cad080617d2fe265d2b17cc249e9bd72c73cc498fab6588a6",
-          "size": 150383264,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_amd64.deb"
-        },
-        "brave-origin-nightly_1.103.45_amd64.deb.sha256": {
-          "blake2b": "ee5cba947cee656b4e7f9f614568a1d204b2c977ef4dcb8f914d75ea0ce3fd080ff2068cb0cfdfd866807501bc3256e4bfe8555c86789bbe7950472262907d81",
-          "filename": "brave-origin-nightly_1.103.45_amd64.deb.sha256",
-          "sha256": "9f578638cbb180699cc31738d4a0b1efcfa19d6064f8327315daa4519cb5c14b",
-          "sha512": "af7247d47bd86ea7388c1adeac1f41679a7cf70af400da30b23c7717a780577c4eeb709da90760b37dd28f8a578c0896ff4956e6725fba2b79e4868cac637049",
-          "size": 105,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_amd64.deb.sha256"
-        },
-        "brave-origin-nightly_1.103.45_amd64.deb.sha256.asc": {
-          "blake2b": "1d0517d370ea7abb8cfcd6d98d5c7deb7a62b19380200bbd7a9721fdf7511ba42bfb34d1a43d9d3daf0b20c6cd6779db7dbd7d1b18bb70b1db5339854cc1e4c8",
-          "filename": "brave-origin-nightly_1.103.45_amd64.deb.sha256.asc",
-          "sha256": "d5f2b0940db96bd79574045319f3a49597ad28102c56a86293d3941c56983f30",
-          "sha512": "3680e6a2e263d9e9e18433e4651065c788349d91a2763f0893ff864f8ea96a32d94f8ca84e004db497da1ee12227062383332c9dc6cb51e781ea7abf483a1043",
-          "size": 833,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_amd64.deb.sha256.asc"
-        },
-        "brave-origin-nightly_1.103.45_arm64.deb": {
-          "blake2b": "5d60feb76a006e7f24143d4563b37482e119ae9172f41fb1b50419f3a5604158e94605666d695ac331cb52609b23b64d80e8f69bc2911c612b06af32a5044816",
-          "filename": "brave-origin-nightly_1.103.45_arm64.deb",
-          "sha256": "97b7749d414f146d2367115f136a91b519c71b5b2b535e9845fcb544e1d17f7c",
-          "sha512": "d466292ada9ee197c17ad4ef1e1b510d56cb50c57a86c800e25ed5eb4af2383e2e90bb33dcc56186ca6427be6e26cdf6f8b97f50a2629f7054a08f16626009c0",
-          "size": 136156312,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_arm64.deb"
-        },
-        "brave-origin-nightly_1.103.45_arm64.deb.sha256": {
-          "blake2b": "4d6bf5c94e19250415fd686cbbe4ac549e8157bc069e1c0bfdbf40af878223c91e9950715df4deab7826a8e8dd03d695303b1cbd9b9cf41a42f9f53fcd3ac916",
-          "filename": "brave-origin-nightly_1.103.45_arm64.deb.sha256",
-          "sha256": "a8188b577af82ff401a21c7d7ce5fd290e5478ecb1621ab260d2aae80581c319",
-          "sha512": "81f0575ef1d4813f111c197a56b9458a13cc1ef3a16c749b80926e0ac29b6c660880e1c34c547f34c75735dc6cb77319e401597170dbe4528bd52efa3095b4c8",
-          "size": 105,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_arm64.deb.sha256"
-        },
-        "brave-origin-nightly_1.103.45_arm64.deb.sha256.asc": {
-          "blake2b": "ce587580dc1057ea7305a571a98b8cae10d2f109bdedaa67f00592e2c4d3c38921a667de57fd0a400038b50a426c706034d9f5d34986fdee175220ca3d55f213",
-          "filename": "brave-origin-nightly_1.103.45_arm64.deb.sha256.asc",
-          "sha256": "9a4d02fc21475ba2c02448c5bdc4590e0f7252f56ff7b0ad7a58dc7fc3124504",
-          "sha512": "7678de4fed27222822a638ce7884b91f53ca751a5e4fcd57cc8a283390bb6b4c22f412540b125e74b3db28f728ab3524b53bcb15278f2c52900cbd9f363a1963",
-          "size": 833,
-          "url": "https://github.com/brave/brave-browser/releases/download/v1.103.45/brave-origin-nightly_1.103.45_arm64.deb.sha256.asc"
-        }
-      },
-      "ebuild_rel_path": "www-client/brave-origin-nightly/brave-origin-nightly-1.103.45.ebuild",
-      "final": true,
-      "is_official_signature": true,
-      "payload_sha256": {
-        "brave-origin-nightly_1.103.45_amd64.deb": "0c842d856a6a9b9070fede423afa1fca65d3acb91602bbf579d55519511a5c93",
-        "brave-origin-nightly_1.103.45_arm64.deb": "97b7749d414f146d2367115f136a91b519c71b5b2b535e9845fcb544e1d17f7c"
-      },
-      "pv": "1.103.45",
-      "pvr": "1.103.45",
-      "revision": 0,
-      "signature_key": null,
-      "signature_markers": {
-        "brave-origin-nightly_1.103.45_amd64.deb.sha256": "sha256=9f578638cbb180699cc31738d4a0b1efcfa19d6064f8327315daa4519cb5c14b;updated_at=2026-12-16T13:36:08Z",
-        "brave-origin-nightly_1.103.45_amd64.deb.sha256.asc": "sha256=d5f2b0940db96bd79574045319f3a49597ad28102c56a86293d3941c56983f30;updated_at=2026-12-16T13:36:11Z",
-        "brave-origin-nightly_1.103.45_arm64.deb.sha256": "sha256=a8188b577af82ff401a21c7d7ce5fd290e5478ecb1621ab260d2aae80581c319;updated_at=2026-12-16T13:16:44Z",
-        "brave-origin-nightly_1.103.45_arm64.deb.sha256.asc": "sha256=9a4d02fc21475ba2c02448c5bdc4590e0f7252f56ff7b0ad7a58dc7fc3124504;updated_at=2026-12-16T13:16:47Z"
-      },
-      "template_vars": {
-        "channel": "nightly",
-        "deb_amd64": "brave-origin-nightly_1.103.45_amd64.deb",
-        "deb_arm64": "brave-origin-nightly_1.103.45_arm64.deb",
-        "pn": "brave-origin-nightly",
-        "product": "brave-origin",
-        "release_tag": "v1.103.45"
-      },
-      "verify_sig_skip_reason": "stream does not use signature verification",
-      "verify_sig_testable": false
-    },
     "1.103.49": {
       "distfiles": {
         "brave-origin-nightly_1.103.49_amd64.deb": {
@@ -240,6 +82,85 @@
       },
       "verify_sig_skip_reason": "stream does not use signature verification",
       "verify_sig_testable": false
+    },
+    "1.104.4": {
+      "distfiles": {
+        "brave-origin-nightly_1.104.4_amd64.deb": {
+          "blake2b": "ae8b979bc55bd9367d327ecf3dc5f06d869f9d13e70edd35eee22e814bdb28dab2faee077a6ca9c75ad41c73fe46929010115d106245623ddb01e380109a98cd",
+          "filename": "brave-origin-nightly_1.104.4_amd64.deb",
+          "sha256": "3e29aebe1fcf29f2e9c430a8d0b6c480eea24100d857c8ca66daff0b83b91292",
+          "sha512": "7f09627427f4562a6199d2cc2687aac8fd286103657a41c0b771f9aa1f643cf342956bb2c481f164354d350c29e3b57a151216491fe2680c94d823af2a794c5c",
+          "size": 150403340,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_amd64.deb"
+        },
+        "brave-origin-nightly_1.104.4_amd64.deb.sha256": {
+          "blake2b": "d1109fe59bdeb1863cf1561987b75f6fb9a0f39243fd8737e671ee543146e5e7fb79381c0c8b8869f45ecf46a3c4734e79887f522d91d8b7dc9091721d06b780",
+          "filename": "brave-origin-nightly_1.104.4_amd64.deb.sha256",
+          "sha256": "a259c92d0c76f9f18ed27a6c514043510e8b67e717303e58ae81494ba7b941a2",
+          "sha512": "ca0898204000b9c3b8e16d6fe32637d5479492335dd42773ed3c3bfaa9b0ed81983df3cb7e7777c1b0b138f2873bd8a0e0f9088bff113b50426afd799e14bb2d",
+          "size": 104,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_amd64.deb.sha256"
+        },
+        "brave-origin-nightly_1.104.4_amd64.deb.sha256.asc": {
+          "blake2b": "918645ead297a28c5c16e3320014579a4c34717c63b72badc9a5fee987f5d5639f97fe260145c099ce0677a41013f7423e4d643427615e9904b15ee335a03ff2",
+          "filename": "brave-origin-nightly_1.104.4_amd64.deb.sha256.asc",
+          "sha256": "5ad1d610a4bcf3d1ba9af5b862c9a0358065060bf85b778738a709437ea61c84",
+          "sha512": "00ea13c64707a70e7a3438ec03e274f0229222512a2a276554baf606cf5b37ebe4130ff45aa58725b8aad607631faee45e57a2a133e242871873684b3d3dafae",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_amd64.deb.sha256.asc"
+        },
+        "brave-origin-nightly_1.104.4_arm64.deb": {
+          "blake2b": "6cbfe1471a4a1b4abcdcfeb5d78abca4a93235cc319f90cf0954567a5ebc44d3bd956cad2d88528df752f2a4e18da430b5f5cabb0fbe6f0ecb745bef2b75c65f",
+          "filename": "brave-origin-nightly_1.104.4_arm64.deb",
+          "sha256": "6b8e97b9cfd330b0bc1dce96a0babc5e97a48683cf01234b5d8cd6bf46c0d4c1",
+          "sha512": "fbedf9b162ca597b3c8a0d87318e9badfdfade6b9e63c70345912a4b40ed799359d1d19999718e432c06aa4435e85adf0944c9ad6ce37b784991493b0d340222",
+          "size": 136147324,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_arm64.deb"
+        },
+        "brave-origin-nightly_1.104.4_arm64.deb.sha256": {
+          "blake2b": "c10b2f94797e741af2090f2fcb25e363fea791ce44871c306effe3112aed84b081de7a5d1edb0953dbca019417b017f0d50c49c75c100a45c46b096dad2266d2",
+          "filename": "brave-origin-nightly_1.104.4_arm64.deb.sha256",
+          "sha256": "169eae1c8b442e7eaae4f6d72c85c60c7d8d0c23e18d1345b18e03a303bfb001",
+          "sha512": "bc892f8336608dcef462a065274012ed23f311bde8356cd6db6dc581bf7eb26b61fa3bcc0589faa625afa6ed98fa1ff44b569a2cb6e435e3e104265775804d13",
+          "size": 104,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_arm64.deb.sha256"
+        },
+        "brave-origin-nightly_1.104.4_arm64.deb.sha256.asc": {
+          "blake2b": "fddc05b2843f18e176bc9773807ceab6b5b33b797819f6e9226e78aacf174f16d294ba28336562b8d444a80e9248cf938d65a8dc4da4419d6bef429736e017c6",
+          "filename": "brave-origin-nightly_1.104.4_arm64.deb.sha256.asc",
+          "sha256": "6d3df29aad185d3c055ee23fc0958f880b68a0c47dd657012459db421d6c2b8e",
+          "sha512": "7419fdaa8a05359ea14cbd866ac6145a5173304ddb6c96e0d1b24bab1fd21bc8b7b80e2c1ec67fdf3f8c5f64108c6460627866cf46aa4d531bc53cb18a415024",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.4/brave-origin-nightly_1.104.4_arm64.deb.sha256.asc"
+        }
+      },
+      "ebuild_rel_path": "www-client/brave-origin-nightly/brave-origin-nightly-1.104.4.ebuild",
+      "final": true,
+      "is_official_signature": true,
+      "payload_sha256": {
+        "brave-origin-nightly_1.104.4_amd64.deb": "3e29aebe1fcf29f2e9c430a8d0b6c480eea24100d857c8ca66daff0b83b91292",
+        "brave-origin-nightly_1.104.4_arm64.deb": "6b8e97b9cfd330b0bc1dce96a0babc5e97a48683cf01234b5d8cd6bf46c0d4c1"
+      },
+      "pv": "1.104.4",
+      "pvr": "1.104.4",
+      "revision": 0,
+      "signature_key": "2739F6DFC3077EA8A193A2B23DCB1DA4732251B4",
+      "signature_markers": {
+        "brave-origin-nightly_1.104.4_amd64.deb.sha256": "sha256=a259c92d0c76f9f18ed27a6c514043510e8b67e717303e58ae81494ba7b941a2;updated_at=2026-12-18T13:38:57Z",
+        "brave-origin-nightly_1.104.4_amd64.deb.sha256.asc": "sha256=5ad1d610a4bcf3d1ba9af5b862c9a0358065060bf85b778738a709437ea61c84;updated_at=2026-12-18T13:38:59Z",
+        "brave-origin-nightly_1.104.4_arm64.deb.sha256": "sha256=169eae1c8b442e7eaae4f6d72c85c60c7d8d0c23e18d1345b18e03a303bfb001;updated_at=2026-12-18T13:19:13Z",
+        "brave-origin-nightly_1.104.4_arm64.deb.sha256.asc": "sha256=6d3df29aad185d3c055ee23fc0958f880b68a0c47dd657012459db421d6c2b8e;updated_at=2026-12-18T13:19:16Z"
+      },
+      "template_vars": {
+        "channel": "nightly",
+        "deb_amd64": "brave-origin-nightly_1.104.4_amd64.deb",
+        "deb_arm64": "brave-origin-nightly_1.104.4_arm64.deb",
+        "pn": "brave-origin-nightly",
+        "product": "brave-origin",
+        "release_tag": "v1.104.4"
+      },
+      "verify_sig_skip_reason": null,
+      "verify_sig_testable": true
     }
   }
 }
