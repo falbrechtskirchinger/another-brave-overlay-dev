@@ -477,11 +477,13 @@ jobs:
     if: always() && github.event_name == 'pull_request' && needs.prepare.result == 'success' && !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
     runs-on: ubuntu-latest
     concurrency:
-      group: reap-badge-${{ github.event.pull_request.head.ref }}
+      group: reap-automerge
       cancel-in-progress: false
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.REAP_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Checkout reap
         uses: actions/checkout@v7
