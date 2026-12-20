@@ -154,6 +154,17 @@ jobs:
           priority = 50
           EOF
 
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
+
       - name: Test stream ebuilds
         run: |
           reap ci test-stream --stream "brave-browser" --mode diff --base-ref "${{ github.event.pull_request.base.sha || 'HEAD~1' }}" --head-ref "${{ github.event.pull_request.head.sha || 'HEAD' }}" --overlay-dir "overlay" --step-summary --no-install-deps
@@ -201,6 +212,17 @@ jobs:
           auto-sync = no
           priority = 50
           EOF
+
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
 
       - name: Test stream ebuilds
         run: |
@@ -250,6 +272,17 @@ jobs:
           priority = 50
           EOF
 
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
+
       - name: Test stream ebuilds
         run: |
           reap ci test-stream --stream "brave-browser-beta" --mode diff --base-ref "${{ github.event.pull_request.base.sha || 'HEAD~1' }}" --head-ref "${{ github.event.pull_request.head.sha || 'HEAD' }}" --overlay-dir "overlay" --step-summary --no-install-deps
@@ -297,6 +330,17 @@ jobs:
           auto-sync = no
           priority = 50
           EOF
+
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
 
       - name: Test stream ebuilds
         run: |
@@ -346,6 +390,17 @@ jobs:
           priority = 50
           EOF
 
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
+
       - name: Test stream ebuilds
         run: |
           reap ci test-stream --stream "brave-browser-nightly" --mode diff --base-ref "${{ github.event.pull_request.base.sha || 'HEAD~1' }}" --head-ref "${{ github.event.pull_request.head.sha || 'HEAD' }}" --overlay-dir "overlay" --step-summary --no-install-deps
@@ -393,6 +448,17 @@ jobs:
           auto-sync = no
           priority = 50
           EOF
+
+      - name: Install OpenPGP signing keys
+        run: |
+          if [ -d keys ]; then
+            mkdir -p /usr/share/openpgp-keys
+            for key in keys/*.asc; do
+              if [ -f "$key" ]; then
+                cp "$key" /usr/share/openpgp-keys/
+              fi
+            done
+          fi
 
       - name: Test stream ebuilds
         run: |
