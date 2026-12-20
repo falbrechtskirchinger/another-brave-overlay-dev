@@ -33,6 +33,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.REAP_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Checkout reap
         uses: actions/checkout@v7
