@@ -511,7 +511,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.REAP_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
-          reap pr automerge --repo "${{ github.repository }}" --pr "${{ github.event.pull_request.number }}" --exclude-check "Automerge PR"
+          reap pr automerge --repo "${{ github.repository }}" --pr "${{ github.event.pull_request.number }}" --exclude-check "Automerge PR" --exclude-check "Handle PR command"
       - name: Write stream badge
         id: badge
         if: >-

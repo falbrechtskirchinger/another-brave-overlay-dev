@@ -59,7 +59,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.REAP_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
-          reap pr handle-event --repo "${{ github.repository }}" --step-summary
+          reap pr handle-event --repo "${{ github.repository }}" --exclude-check "Automerge PR" --exclude-check "Handle PR command" --step-summary
       - name: Write held badge
         id: badge
         if: steps.command.outputs.badge_state == 'open_manual'
