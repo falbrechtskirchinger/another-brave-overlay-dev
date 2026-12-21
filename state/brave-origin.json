@@ -181,10 +181,10 @@
           "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-origin_1.101.67_amd64.deb.sha256"
         },
         "brave-origin_1.101.67_amd64.deb.sha256.asc": {
-          "blake2b": "7ba2ea486e4205bc977a9a7802a3b978ced7c216eff870082178bba98a8e8a3da31723b2ee95df026fb596a6f8851b485f35665db248606ad821095562065c69",
+          "blake2b": "30a9f3a5d2d9d03375e24b6c565be514a8bef49226d8a5c1493f2317867ee987077ed0e466e48f8d300c4e69a93aae100e9fe64ed5c53377ff03a61ad67db329",
           "filename": "brave-origin_1.101.67_amd64.deb.sha256.asc",
-          "sha256": "b94488e76917f39489195c9ae44f6502a66a6e1ca4a2f4c9532eefec4aac86c0",
-          "sha512": "0e2239567e928a1bf6c83429622ae5e668eddf02b871bd8304f7d28dd754e186ee29e98d5c7850f4bed34db97431394c63a77e5d1654ac27183a354faa1be9e3",
+          "sha256": "7374bf7955b1a9c04086e4e2a4ba197e50ba0ba938d01c079387c949fdb884d1",
+          "sha512": "832b3a9c300696445688ce5d248f823ca30891b08dc2c444268c3f7483f7159c6b9f05d3835957f8e33f1a6e691ca0ed18956cbf567c7dcb9d59c113e7cc5e15",
           "size": 833,
           "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-origin_1.101.67_amd64.deb.sha256.asc"
         },
@@ -205,10 +205,10 @@
           "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-origin_1.101.67_arm64.deb.sha256"
         },
         "brave-origin_1.101.67_arm64.deb.sha256.asc": {
-          "blake2b": "ff910347c527dd6579b60bd47782b41b8c6b918699de191ebc406e97549523629c9074754de2db86e68f951329d513e732ed8b04f9604a0df250cad4ede8d43c",
+          "blake2b": "5bd8e4a34adf5989df9dbd6710293f34a8e1a7075a33748acb81d9e848b76e69e94a3c529901c3a06732abfd40c89ccf599a59478dcae7b99d56ba1e95e1416a",
           "filename": "brave-origin_1.101.67_arm64.deb.sha256.asc",
-          "sha256": "089e3450f0f8271276b3c0163d519e5690869c3347fd69791daf8da7cb27dd03",
-          "sha512": "ddae25b906656299f9ab6762724ecde4d90598697f989120ab1cb1f43369e55ccb4f71e9c9f5203eafd45dbdc62dfea809ab56a43b62d7af368e4ec0f025ce88",
+          "sha256": "6f597752448a22ca1aad670befa0cfa006a44bc93bb61d8e823d04fa159bcf49",
+          "sha512": "fee0ad8b45b776dcaf9c62a6b4511a53330a4a08b7be992e599e677beb8f106ecfdd9b6032aed6564d93ec913df3bef808099b956dd496761c162e6539e6447d",
           "size": 833,
           "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-origin_1.101.67_arm64.deb.sha256.asc"
         }
@@ -226,9 +226,9 @@
       "signature_key": "B840107020F8BED83CF7696DEDC0814C91A8144D",
       "signature_markers": {
         "brave-origin_1.101.67_amd64.deb.sha256": "sha256=1228c5a74d5625218e4127e6bb9a64dbda30d9cc8643a3d86ba699b6746e29bb;updated_at=2026-12-18T07:53:50Z",
-        "brave-origin_1.101.67_amd64.deb.sha256.asc": "sha256=b94488e76917f39489195c9ae44f6502a66a6e1ca4a2f4c9532eefec4aac86c0;updated_at=2026-12-18T18:14:36Z",
+        "brave-origin_1.101.67_amd64.deb.sha256.asc": "sha256=7374bf7955b1a9c04086e4e2a4ba197e50ba0ba938d01c079387c949fdb884d1;updated_at=2026-12-21T14:42:00Z",
         "brave-origin_1.101.67_arm64.deb.sha256": "sha256=f85d5a6dc06b3de115749c47b60d30f8ab59d5872618b40e079d5ce7c40d02c4;updated_at=2026-12-18T07:33:45Z",
-        "brave-origin_1.101.67_arm64.deb.sha256.asc": "sha256=089e3450f0f8271276b3c0163d519e5690869c3347fd69791daf8da7cb27dd03;updated_at=2026-12-18T18:14:36Z"
+        "brave-origin_1.101.67_arm64.deb.sha256.asc": "sha256=6f597752448a22ca1aad670befa0cfa006a44bc93bb61d8e823d04fa159bcf49;updated_at=2026-12-21T14:42:00Z"
       },
       "template_vars": {
         "channel": "stable",
