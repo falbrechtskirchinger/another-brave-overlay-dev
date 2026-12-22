@@ -162,6 +162,85 @@
       "verify_sig_skip_reason": null,
       "verify_sig_testable": true
     },
+    "1.104.14": {
+      "distfiles": {
+        "brave-browser-nightly_1.104.14_amd64.deb": {
+          "blake2b": "57c66691d0ec356b3ddf17f5f6bf917d3468d9224d5e7f137ba852d1b963a3f4faef02f62201ec5b9ce44ee9387bdbf20406f63fefee48ebf1f147cc9054d577",
+          "filename": "brave-browser-nightly_1.104.14_amd64.deb",
+          "sha256": "9e112360cfbdef49feec9428173ae7d67c5c1d9d82e126a8831cac93a7f50b7f",
+          "sha512": "ebd10399b03e82577bb5819d1c9e54574a0712e9fabf1625e1f50492379e62e2234a97fc22e16dd51aaee49866db93a01d5ac8ddf36af585ef7d338a46b1bead",
+          "size": 167987596,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_amd64.deb"
+        },
+        "brave-browser-nightly_1.104.14_amd64.deb.sha256": {
+          "blake2b": "03c6ffab968678d14dfc37ae952cf3dab954ff0922cad759edd9c3c5be229fda0f163442055ffff242ea165a33e909fae270c62945e4cf2a23924014adf1616e",
+          "filename": "brave-browser-nightly_1.104.14_amd64.deb.sha256",
+          "sha256": "03456d4142ca05730bb2f11dc69783bf153575347d33bf44dfc13a787a01092e",
+          "sha512": "dc72d8332c4d893f561015672099a608fff781fdee064a72a8e0b0126e66e88c8203ba7dbb5a8a69e65308e639c91b73cd2d9cec8fe76c5c63d93596fb749e9d",
+          "size": 106,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_amd64.deb.sha256"
+        },
+        "brave-browser-nightly_1.104.14_amd64.deb.sha256.asc": {
+          "blake2b": "581920eab34fdb6a3aa87d774c521c4e3631b3e61e54937d79c93fa9372871eb60bd9ae0623c847ec83fd40f09d9b9b30858562c503df9315db32a8949df8133",
+          "filename": "brave-browser-nightly_1.104.14_amd64.deb.sha256.asc",
+          "sha256": "d142c3d044a80ec57b8e0e6cc7e29e00b0d6a5bf24ec69e5a10aacb04ca1599c",
+          "sha512": "25ce6fdc06f0409d4a9d30bfb496378d03bf4a472dfc28d88239a1e4b99abc8d081d3a3f1d0e4e4fc51ce151893a68b418ee597937b2e01790af784091c46b29",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_amd64.deb.sha256.asc"
+        },
+        "brave-browser-nightly_1.104.14_arm64.deb": {
+          "blake2b": "2518bf5acd4adf88be62820f28663e50a175dfa9a3f44ed3a2031e1c6d29f00832700f725e71c337561828361a7974c7b5928b0dfdd3d67df4ee847c118c14ac",
+          "filename": "brave-browser-nightly_1.104.14_arm64.deb",
+          "sha256": "83b44c720a0ee6fac647fe130881238e3735ced3183a2c406f0f41887b0bf2fe",
+          "sha512": "13bd1fc1c8b1ee798d4d89c9943363c2026191654d918bfccae828a019d46427667a6dbd85c74f3c5f10131f05c912f607a6fc7649235e97b2bc8536c46e02f0",
+          "size": 152791392,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_arm64.deb"
+        },
+        "brave-browser-nightly_1.104.14_arm64.deb.sha256": {
+          "blake2b": "5248033a5e4bb350d7bf9c9c3a84144577661c154677e15c6d02e8a2ee3480f7d284e600ce873987e76f2b7381e7297ff109e63c836f8b7b1abd138e32280b1e",
+          "filename": "brave-browser-nightly_1.104.14_arm64.deb.sha256",
+          "sha256": "9d5795ed583b721fefe92c6f54004f7168d47e5047f9e4b20f864a01b99a6b99",
+          "sha512": "09a0db604254b3889823273c53d929edeb013c81f47d24316c96c58cad2f5110c37d1e44a43244b8d19a65b09bcfda8b53c5aefb243f74d230b774d92e40bccd",
+          "size": 106,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_arm64.deb.sha256"
+        },
+        "brave-browser-nightly_1.104.14_arm64.deb.sha256.asc": {
+          "blake2b": "aaf4f49e98a444738fe1c57852da971197f0ce5b0f1e06f6596f72f2e26f0b320b3e2fcdc9722e40ed1be1ddb7653ce1a3ef0ac9f7a26c5e86490a1fd4b50ebe",
+          "filename": "brave-browser-nightly_1.104.14_arm64.deb.sha256.asc",
+          "sha256": "8890af6c696a0bb608e73974762717c40a0263f7ef34517123860a152b3cd52f",
+          "sha512": "a07be712700f1191a3a08553a983c96f14a883950ba1fc439f80da9efb7f113e93165b9799535470591c91b6eacdd16ad4cc1c703e168223a239ea3e4d112975",
+          "size": 833,
+          "url": "https://github.com/brave/brave-browser/releases/download/v1.104.14/brave-browser-nightly_1.104.14_arm64.deb.sha256.asc"
+        }
+      },
+      "ebuild_rel_path": "www-client/brave-browser-nightly/brave-browser-nightly-1.104.14.ebuild",
+      "final": true,
+      "is_official_signature": true,
+      "payload_sha256": {
+        "brave-browser-nightly_1.104.14_amd64.deb": "9e112360cfbdef49feec9428173ae7d67c5c1d9d82e126a8831cac93a7f50b7f",
+        "brave-browser-nightly_1.104.14_arm64.deb": "83b44c720a0ee6fac647fe130881238e3735ced3183a2c406f0f41887b0bf2fe"
+      },
+      "pv": "1.104.14",
+      "pvr": "1.104.14",
+      "revision": 0,
+      "signature_key": "2739F6DFC3077EA8A193A2B23DCB1DA4732251B4",
+      "signature_markers": {
+        "brave-browser-nightly_1.104.14_amd64.deb.sha256": "sha256=03456d4142ca05730bb2f11dc69783bf153575347d33bf44dfc13a787a01092e;updated_at=2026-12-22T13:50:29Z",
+        "brave-browser-nightly_1.104.14_amd64.deb.sha256.asc": "sha256=d142c3d044a80ec57b8e0e6cc7e29e00b0d6a5bf24ec69e5a10aacb04ca1599c;updated_at=2026-12-22T13:50:33Z",
+        "brave-browser-nightly_1.104.14_arm64.deb.sha256": "sha256=9d5795ed583b721fefe92c6f54004f7168d47e5047f9e4b20f864a01b99a6b99;updated_at=2026-12-22T13:37:39Z",
+        "brave-browser-nightly_1.104.14_arm64.deb.sha256.asc": "sha256=8890af6c696a0bb608e73974762717c40a0263f7ef34517123860a152b3cd52f;updated_at=2026-12-22T13:37:42Z"
+      },
+      "template_vars": {
+        "channel": "nightly",
+        "deb_amd64": "brave-browser-nightly_1.104.14_amd64.deb",
+        "deb_arm64": "brave-browser-nightly_1.104.14_arm64.deb",
+        "pn": "brave-browser-nightly",
+        "product": "brave-browser",
+        "release_tag": "v1.104.14"
+      },
+      "verify_sig_skip_reason": null,
+      "verify_sig_testable": true
+    },
     "1.104.4": {
       "distfiles": {
         "brave-browser-nightly_1.104.4_amd64.deb": {
